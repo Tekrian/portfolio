@@ -6,7 +6,7 @@
   <title>Briand Kokou TETEH | Portfolio</title>
   <meta name="description" content="Portfolio de Briand Kokou TETEH, étudiant en 2e année de BUT Informatique à l'IUT d'Aix-Marseille (Arles). Recherche un stage du 29 mars au 18 juin 2027.">
   <meta name="author" content="Briand Kokou TETEH">
-  <meta name="theme-color" content="#0d1017">
+  <meta name="theme-color" content="#0c0c0f">
   <!-- Aperçu quand le lien est partagé (LinkedIn, WhatsApp, Discord…) -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Briand Kokou TETEH | Portfolio">
@@ -15,6 +15,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Thème :"nuit", "mediterranee", "ocean", "emeraude", "lavande" ou "corail". -->
+  <script>
+    var DEFAULT_THEME = "mediterranee";
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t || DEFAULT_THEME);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/themes.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/header.css">
   <link rel="stylesheet" href="css/accueil.css">
@@ -47,6 +57,21 @@
         <div class="lang-switch" role="group" aria-label="Langue / Language">
           <button type="button" class="lang-btn is-active" data-lang="fr">FR</button>
           <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <div class="theme-picker">
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="theme-menu">
+            <span class="theme-dot" aria-hidden="true"></span>
+            <span class="sr-only" data-i18n="theme.label">Changer de thème</span>
+          </button>
+          <div class="theme-menu" id="theme-menu" role="radiogroup" aria-labelledby="theme-menu-title" hidden>
+            <p class="theme-menu-title" id="theme-menu-title" data-i18n="theme.title">Thème</p>
+            <button type="button" class="theme-option" role="radio" aria-checked="false" data-theme-id="nuit"><span class="theme-swatch" aria-hidden="true"></span><span data-i18n="theme.nuit">Nuit</span></button>
+            <button type="button" class="theme-option" role="radio" aria-checked="false" data-theme-id="mediterranee"><span class="theme-swatch" aria-hidden="true"></span><span data-i18n="theme.mediterranee">Méditerranée</span></button>
+            <button type="button" class="theme-option" role="radio" aria-checked="false" data-theme-id="ocean"><span class="theme-swatch" aria-hidden="true"></span><span data-i18n="theme.ocean">Océan</span></button>
+            <button type="button" class="theme-option" role="radio" aria-checked="false" data-theme-id="emeraude"><span class="theme-swatch" aria-hidden="true"></span><span data-i18n="theme.emeraude">Émeraude</span></button>
+            <button type="button" class="theme-option" role="radio" aria-checked="false" data-theme-id="lavande"><span class="theme-swatch" aria-hidden="true"></span><span data-i18n="theme.lavande">Lavande</span></button>
+            <button type="button" class="theme-option" role="radio" aria-checked="false" data-theme-id="corail"><span class="theme-swatch" aria-hidden="true"></span><span data-i18n="theme.corail">Corail</span></button>
+          </div>
         </div>
         <button type="button" class="burger" id="burger" aria-label="Menu" aria-expanded="false">
           <span></span><span></span><span></span>
@@ -86,6 +111,7 @@
   <script src="js/projets.js"></script>
   <script src="js/contact.js"></script>
   <script src="js/cv.js"></script>
+  <script src="js/theme.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

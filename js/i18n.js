@@ -6,6 +6,14 @@
    ========================================================= */
 
 const TRANSLATIONS_EN = {
+  "theme.label": "Change theme",
+  "theme.title": "Theme",
+  "theme.nuit": "Night",
+  "theme.mediterranee": "Mediterranean",
+  "theme.ocean": "Ocean",
+  "theme.emeraude": "Emerald",
+  "theme.lavande": "Lavender",
+  "theme.corail": "Coral",
   "nav.about": "About",
   "nav.path": "Education",
   "nav.skills": "Skills",

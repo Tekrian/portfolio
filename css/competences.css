@@ -32,13 +32,13 @@
   font-weight: 500;
   transition: transform .2s, background .2s;
 }
-.tool:hover { transform: translateX(4px); background: #252c3d; }
+.tool:hover { transform: translateX(4px); background: var(--surface-hover); }
 .tool-icon {
   width: 34px; height: 34px;
   flex-shrink: 0;
   border-radius: 8px;
   object-fit: contain;
-  background: #fff;
+  background: var(--logo-bg);
   padding: 4px;
 }
 .tool-icon.txt {

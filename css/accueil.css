@@ -10,8 +10,8 @@
   padding: calc(var(--header-h) + 40px) 0 80px;
   overflow: hidden;
   background:
-    radial-gradient(900px 500px at 85% 20%, rgba(242,165,65,.08), transparent 60%),
-    radial-gradient(700px 500px at 0% 100%, rgba(95,179,179,.07), transparent 60%);
+    radial-gradient(900px 500px at 85% 20%, var(--glow-1), transparent 60%),
+    radial-gradient(700px 500px at 0% 100%, var(--glow-2), transparent 60%);
 }
 
 .hero-grid {
@@ -31,8 +31,8 @@
   font-size: .85rem;
   font-weight: 500;
   color: var(--text);
-  background: rgba(95,179,179,.1);
-  border: 1px solid rgba(95,179,179,.35);
+  background: var(--accent-2-soft);
+  border: 1px solid var(--accent-2-border);
   border-radius: 999px;
 }
 
@@ -98,7 +98,7 @@
 .hero-tux {
   position: relative;
   width: 52%;
-  filter: drop-shadow(0 18px 30px rgba(0,0,0,.45));
+  filter: drop-shadow(0 18px 30px var(--shadow-color));
   animation: float 6s ease-in-out infinite;
 }
 

@@ -67,10 +67,10 @@
   border-color: var(--accent);
   box-shadow: 0 0 0 3px var(--accent-soft);
 }
-.contact-form .is-invalid { border-color: #e06c6c; }
+.contact-form .is-invalid { border-color: var(--danger); }
 .form-status { margin: 0; font-size: .9rem; min-height: 1.2em; }
 .form-status.ok { color: var(--accent-2); }
-.form-status.err { color: #e06c6c; }
+.form-status.err { color: var(--danger); }
 .form-note { margin: 0; font-size: .78rem; color: var(--muted); }
 
 .cv-btn { margin-top: 24px; }

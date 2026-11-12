@@ -36,8 +36,8 @@
 }
 .project:hover {
   transform: translateY(-6px);
-  border-color: rgba(242,165,65,.45);
-  box-shadow: 0 20px 40px -20px rgba(0,0,0,.6);
+  border-color: var(--accent-border);
+  box-shadow: 0 20px 40px -20px var(--shadow-color);
 }
 .project.is-hidden { display: none; }
 
@@ -141,5 +141,5 @@ details p, .feat { color: var(--muted); font-size: .9rem; margin: 12px 0 0; }
   transition: border-color .2s, color .2s, background .2s;
 }
 .project-link:hover { border-color: var(--accent); color: var(--accent); }
-.project-link--primary { background: var(--accent); border-color: var(--accent); color: #141414; }
-.project-link--primary:hover { background: #f7b65f; color: #141414; }
+.project-link--primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.project-link--primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--on-accent); }

@@ -1,0 +1,143 @@
+/* =========================================================
+   Thèmes de couleurs
+   Toutes les couleurs viennent de la charte graphique
+   d'Aix-Marseille Université (2024), adaptées pour rester lisibles.
+
+   Chaque thème ne définit que ses couleurs de base ; les variantes
+   (transparences, survols, ombres) sont calculées en bas du fichier.
+
+   Ajouter un thème :
+   1. copier un bloc [data-theme="..."] et changer le nom + les couleurs ;
+   2. l'ajouter dans la liste THEMES de js/theme.js ;
+   3. l'ajouter dans le menu de index.html et sa traduction dans js/i18n.js.
+   ========================================================= */
+
+/* ---------- Nuit (thème par défaut) ----------
+   Jaune or #FAAB08 sur noir (association recommandée par la charte), vert #53DE94 en second. */
+:root,
+[data-theme="nuit"] {
+  color-scheme: dark;
+  --bg: #0c0c0f;
+  --bg-alt: #111116;
+  --surface: #17171c;
+  --surface-2: #1f1f26;
+  --border: #2a2a33;
+  --text: #f2f2f0;
+  --muted: #a3a3ad;
+  --accent: #faab08;
+  --on-accent: #1a1300;
+  --accent-2: #53de94;
+  --logo-bg: #ffffff;
+  --danger: #ff8b7c;
+  --shadow-color: rgba(0, 0, 0, .6);
+}
+
+/* ---------- Méditerranée ----------
+   Bleu roi #1F63DE sur blanc (association recommandée par la charte), violet lavande #660099 en second. */
+[data-theme="mediterranee"] {
+  color-scheme: light;
+  --bg: #ffffff;
+  --bg-alt: #f2f6fd;
+  --surface: #ffffff;
+  --surface-2: #eef3fc;
+  --border: #d6e0f2;
+  --text: #0f1b33;
+  --muted: #4d5a73;
+  --accent: #1f63de;
+  --on-accent: #ffffff;
+  --accent-2: #660099;
+  --logo-bg: #ffffff;
+  --danger: #990000;
+  --shadow-color: rgba(15, 40, 100, .16);
+}
+
+/* ---------- Océan ----------
+   Bleu marine (#00008E assombri), bleu ciel #33CCFF, violet #9966FF. */
+[data-theme="ocean"] {
+  color-scheme: dark;
+  --bg: #06061f;
+  --bg-alt: #09092a;
+  --surface: #10103a;
+  --surface-2: #171748;
+  --border: #25256a;
+  --text: #eaf0ff;
+  --muted: #a4abd6;
+  --accent: #33ccff;
+  --on-accent: #001b26;
+  --accent-2: #9966ff;
+  --logo-bg: #ffffff;
+  --danger: #ff8b7c;
+  --shadow-color: rgba(0, 0, 20, .6);
+}
+
+/* ---------- Émeraude ----------
+   Vert émeraude #009A74 assombri en fond, vert #53DE94, jaune #FED100. */
+[data-theme="emeraude"] {
+  color-scheme: dark;
+  --bg: #07140f;
+  --bg-alt: #0a1a13;
+  --surface: #0f2219;
+  --surface-2: #152c21;
+  --border: #214434;
+  --text: #e8f6ef;
+  --muted: #9fc2b1;
+  --accent: #53de94;
+  --on-accent: #062113;
+  --accent-2: #fed100;
+  --logo-bg: #ffffff;
+  --danger: #ff8b7c;
+  --shadow-color: rgba(0, 10, 5, .6);
+}
+
+/* ---------- Lavande ----------
+   Lavande #DDCCFF, violet #660099, brun orangé #B25600. */
+[data-theme="lavande"] {
+  color-scheme: light;
+  --bg: #faf7ff;
+  --bg-alt: #f3edff;
+  --surface: #ffffff;
+  --surface-2: #f0e9ff;
+  --border: #ddccff;
+  --text: #1d1030;
+  --muted: #5c4f70;
+  --accent: #660099;
+  --on-accent: #ffffff;
+  --accent-2: #b25600;
+  --logo-bg: #ffffff;
+  --danger: #990000;
+  --shadow-color: rgba(60, 0, 100, .14);
+}
+
+/* ---------- Corail ----------
+   Pêche #FFDEBF et rose #FFD4CC, brun orangé #B25600, rouge #990000. */
+[data-theme="corail"] {
+  color-scheme: light;
+  --bg: #fff8f2;
+  --bg-alt: #fff0e3;
+  --surface: #ffffff;
+  --surface-2: #ffeede;
+  --border: #ffd4cc;
+  --text: #2a1810;
+  --muted: #6b5246;
+  --accent: #b25600;
+  --on-accent: #ffffff;
+  --accent-2: #990000;
+  --logo-bg: #ffffff;
+  --danger: #990000;
+  --shadow-color: rgba(90, 40, 10, .14);
+}
+
+/* ---------- Variantes calculées (communes à tous les thèmes) ---------- */
+:root,
+[data-theme] {
+  --accent-soft: color-mix(in srgb, var(--accent) 13%, transparent);
+  --accent-border: color-mix(in srgb, var(--accent) 45%, transparent);
+  --accent-hover: color-mix(in srgb, var(--accent) 85%, var(--text));
+  --accent-2-soft: color-mix(in srgb, var(--accent-2) 12%, transparent);
+  --accent-2-border: color-mix(in srgb, var(--accent-2) 38%, transparent);
+  --surface-hover: color-mix(in srgb, var(--surface-2) 90%, var(--text));
+  --header-bg: color-mix(in srgb, var(--bg) 84%, transparent);
+  --header-bg-solid: color-mix(in srgb, var(--bg) 97%, transparent);
+  --glow-1: color-mix(in srgb, var(--accent) 9%, transparent);
+  --glow-2: color-mix(in srgb, var(--accent-2) 8%, transparent);
+}

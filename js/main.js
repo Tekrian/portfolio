@@ -6,6 +6,7 @@
 
 loadSections().then(function () {
   initLang();
+  initThemePicker();
   initNav();
   initAnimations();
   initImageFallback();
