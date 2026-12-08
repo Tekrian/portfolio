@@ -50,12 +50,12 @@ const TRANSLATIONS_EN = {
 
   "path.title": "Education",
   "path.current": "In progress · 2nd year",
-  "path.1d": "2024 — today",
+  "path.1d": "2025 — today",
   "path.1t": "BUT Computer Science",
   "path.1n": "Second-year internship planned from 29 March to 18 June 2027.",
   "path.2t": "L1 — Professional Degree in Computer Systems and Networks",
   "path.2p": "École Polytechnique de Lomé — Togo",
-  "path.3d": "High school",
+  "path.3d": "2024",
   "path.3t": "Baccalaureate, series C4 (Maths &amp; Physical Sciences)",
   "path.3p": "Lycée de Tsévié 1 — Togo",
 
