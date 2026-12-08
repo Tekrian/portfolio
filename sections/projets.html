@@ -10,6 +10,7 @@
       <button type="button" class="filter is-active" data-filter="all" data-i18n="filter.all">Tous</button>
       <button type="button" class="filter" data-filter="soft" data-i18n="filter.soft">Logiciel</button>
       <button type="button" class="filter" data-filter="web" data-i18n="filter.web">Web</button>
+      <button type="button" class="filter" data-filter="data" data-i18n="filter.data">Base de données</button>
       <button type="button" class="filter" data-filter="sys" data-i18n="filter.sys">Système &amp; matériel</button>
     </div>
 
@@ -45,6 +46,85 @@
             <li>API REST</li>
             <li>Webpack</li>
             <li data-i18n="tag.oop">POO</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project reveal" data-cat="data">
+        <div class="project-img"><img src="assets/img/bdd_qualite_air.png"
+            alt="Diagramme de classes de la base de données sur la qualité de l'air" loading="lazy"></div>
+        <div class="project-body">
+          <span class="project-meta" data-i18n="p10.meta">Projet IUT · Équipe de 2</span>
+          <h3 data-i18n="p10.t">Qualité de l'air : restructuration et analyse des données Atmo</h3>
+          <p data-i18n="p10.d">Restructuration des données ouvertes d'Atmo France sur la qualité de l'air (région
+            Auvergne-Rhône-Alpes) sous PostgreSQL. Toutes les données tenaient dans une seule grande table : nous
+            l'avons découpée en 9 tables pour pouvoir gérer toutes les régions, y ajouter les départements, puis
+            analyser la qualité de l'air par ville et par département.</p>
+          <details>
+            <summary data-i18n="more">Ce que j'ai appris</summary>
+            <p data-i18n="p10.l">Normaliser une base réelle : découper une table unique en blocs géographiques (régions,
+              départements, villes), en référentiels (qualité, polluants) et en mesures. Écrire les scripts de migration
+              : rattacher chaque commune à son département à partir de son code, et transformer les cinq colonnes de
+              polluants en lignes de mesures. Répondre aux besoins d'analyse avec des requêtes avancées : moyennes et
+              maximums par ville, classements de départements avec RANK et PARTITION BY, et requêtes en plusieurs étapes
+              avec WITH.</p>
+          </details>
+          <details>
+            <summary data-i18n="features">Fonctionnalités</summary>
+            <ul class="feat">
+              <li data-i18n="p10.f1">Modèle extensible à toutes les régions, avec ajout des départements</li>
+              <li data-i18n="p10.f2">Migration de toutes les données de l'ancienne table vers le nouveau schéma</li>
+              <li data-i18n="p10.f3">Classement des départements selon leur qualité de l'air moyenne</li>
+              <li data-i18n="p10.f4">Ville la plus exposée aux particules PM10 dans chaque département</li>
+              <li data-i18n="p10.f5">Nombre de « bons » indices (global, PM10, ozone) par département, avec classement
+              </li>
+            </ul>
+          </details>
+          <ul class="tags">
+            <li>PostgreSQL</li>
+            <li data-i18n="tag.advsql">SQL avancé</li>
+            <li data-i18n="tag.norm">Normalisation</li>
+            <li>Migration</li>
+            <li>Open data</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project reveal" data-cat="data">
+        <div class="project-img"><img src="assets/img/bdd_ski.png"
+            alt="Diagramme de classes de la base de données du revendeur de ski" loading="lazy"></div>
+        <div class="project-body">
+          <span class="project-meta" data-i18n="p11.meta">Projet IUT · Individuel</span>
+          <h3 data-i18n="p11.t">Refonte de la base de données d'un revendeur de ski</h3>
+          <p data-i18n="p11.d">Reprise et extension sous PostgreSQL de la base de données d'un revendeur de matériel de
+            ski (cas d'étude). J'ai analysé la base existante pour en corriger les défauts, je l'ai étendue pour gérer
+            les achats auprès des fournisseurs, puis je l'ai interrogée en SQL pour répondre aux questions de
+            l'entreprise.</p>
+          <details>
+            <summary data-i18n="more">Ce que j'ai appris</summary>
+            <p data-i18n="p11.l">Lire une base existante et en repérer les défauts : deux contacts maximum par client,
+              un prix de vente stocké en double. Les corriger en créant une table dédiée, en migrant les données au lieu
+              de les supprimer. Faire évoluer le modèle selon de nouveaux besoins : un stock par taille d'article, des
+              fournisseurs avec leurs prix et délais, des règles de réapprovisionnement. Et traduire des questions
+              métier en requêtes SQL.</p>
+          </details>
+          <details>
+            <summary data-i18n="features">Fonctionnalités</summary>
+            <ul class="feat">
+              <li data-i18n="p11.f1">Correction de la base existante : table des contacts, suppression des redondances
+              </li>
+              <li data-i18n="p11.f2">Gestion des tailles d'articles avec un stock par taille</li>
+              <li data-i18n="p11.f3">Fournisseurs, prix d'achat, délais et règles de réapprovisionnement</li>
+              <li data-i18n="p11.f4">Requêtes d'analyse : articles jamais commandés, effet d'une campagne commerciale,
+                commandes partiellement livrées, ventilation des ventes pour la TVA</li>
+            </ul>
+          </details>
+          <ul class="tags">
+            <li>PostgreSQL</li>
+            <li>SQL</li>
+            <li>UML</li>
+            <li data-i18n="tag.model">Modélisation</li>
+            <li data-i18n="tag.datamig">Migration de données</li>
           </ul>
         </div>
       </article>
@@ -88,8 +168,8 @@
           </ul>
           <div class="project-links">
             <a class="project-link project-link--primary"
-              href="https://github.com/Tekrian/villes_cartes#d%C3%A9monstration"
-              rel="noopener" data-i18n="link.video">Voir la démo</a>
+              href="https://github.com/Tekrian/villes_cartes#d%C3%A9monstration" rel="noopener"
+              data-i18n="link.video">Voir la démo</a>
             <a class="project-link" href="https://github.com/Tekrian/villes_cartes" target="_blank" rel="noopener"
               data-i18n="link.code">Voir le code</a>
           </div>
@@ -156,7 +236,7 @@
         <div class="project-body">
           <span class="project-meta" data-i18n="p1.meta">Projet IUT · CLI</span>
           <h3 data-i18n="p1.t">Bibliothèque numérique</h3>
-          <p data-i18n="p1.d">Application en ligne de commande robuste pour gérer une bibliothèque, répondant
+          <p data-i18n="p1.d">Application en ligne de commande pour gérer une bibliothèque, répondant
             précisément à un cahier des charges exigeant.</p>
           <details>
             <summary data-i18n="more">Ce que j'ai appris</summary>
